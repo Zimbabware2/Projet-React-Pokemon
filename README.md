@@ -1,3 +1,11 @@
+Démarrer l'AP : 
+npm run start:api
+
+
+Démarrer l'application React : 
+npm run dev
+
+
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
@@ -67,9 +75,27 @@ export default defineConfig([
         project: ['./tsconfig.node.json', './tsconfig.app.json'],
         tsconfigRootDir: import.meta.dirname,
       },
+
+
+# Projet React Pokémon
+
+Application web Pokémon développée avec React, TypeScript et Vite, accompagnée d'une API simulée avec `json-server` (`src/models/db.json`) et d'une authentification persistée dans `localStorage`.
+
+## Prérequis
+
+- Node.js (version 18 ou supérieure recommandée)
+- npm
+
+## Installation
+
+Installer les dépendances du projet :
+
+```bash
+npm install
       // other options...
     },
   },
 ])
+
 
 ```
